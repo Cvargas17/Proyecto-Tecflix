@@ -5,7 +5,6 @@ Plataforma distribuida de alojamiento, transcodificación **MPEG-DASH** y stream
 * **Curso:** Algoritmos y Estructuras de Datos II (CE 2103) — Instituto Tecnológico de Costa Rica
 * **Especificación Técnica y Contratos:** Consulta [`SPEC.md`](./SPEC.md) para ver los esquemas de datos, invariantes de ingeniería, endpoints REST y contratos de telemetría.
 
----
 
 ## Estructura del Repositorio
 
